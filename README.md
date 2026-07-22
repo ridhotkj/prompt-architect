@@ -98,14 +98,6 @@ Setelah Antigravity generate kode:
 - Cek browser console buat error.
 - Kalau ada yang salah, kasih feedback spesifik ke Antigravity (bukan cuma "fix it" — bilang *apa* yang break dan gimana cara reproduce-nya).
 
-## Contoh
-
-Cek folder [`EXAMPLES/`](EXAMPLES/) buat real-world compiled prompts:
-- [`myuang-mvp-prompt.md`](EXAMPLES/myuang-mvp-prompt.md) — Personal finance app (React + FastAPI + Supabase).
-- [`simple-todo-app-prompt.md`](EXAMPLES/simple-todo-app-prompt.md) — Bare-bones Todo app (Next.js + Firebase).
-
-Ini nunjukin gimana *output* dari Prompt Architect kayak apa, jadi lo tahu what to expect.
-
 ## Gimana Cara Kerjanya (The Workflow)
 
 Prompt Architect follow 5-stage interview → compile flow:
