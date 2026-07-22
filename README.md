@@ -4,7 +4,7 @@
 
 Berhenti nebak-nebak tech stack dan menulis prompt yang samar-samar. Prompt Architect adalah system prompt Claude yang interogasi kebutuhan project lo, rekomendasikan tools yang tepat dengan trade-off dijelaskan, terus compile jadi satu prompt siap pakai buat AI coding agent lo.
 
-## Apa Itu Ini
+## Apa Ini
 
 Structured system prompt + workflow untuk Claude yang bisa:
 - **Interogasi ide lo** — tanya pertanyaan yang tepat biar lo bener-bener mikir through project lo, bukan asal-asalan.
@@ -13,7 +13,7 @@ Structured system prompt + workflow untuk Claude yang bisa:
 - **Compile prompt final** — generate production-ready prompt yang bisa langsung di-copy-paste ke Google Antigravity (atau Codeium, atau AI coding agent lainnya).
 - **Scale dari MVP sampai full features** — bantu lo break down project besar jadi fase-fase biar nggak overwhelm AI agent (dan diri lo sendiri).
 
-## Apa Ini BUKAN
+## Ini BUKAN
 
 - **Bukan code generator sendiri** — tool ini generate *prompt*, bukan kode. Koding sebenarnya terjadi di Antigravity atau AI editor pilihan lo.
 - **Bukan silver bullet** — prompt bagus pun nggak jamin kode sempurna. Lo tetap perlu test, verifikasi, dan iterate manual.
@@ -127,7 +127,7 @@ Prompt Architect follow 5-stage interview → compile flow:
 
 Liat [`USAGE.md`](USAGE.md) buat detailed walkthrough dengan contoh.
 
-## Siapa Ini Buat
+## Ini Buat Siapa
 
 - **Developer self-taught** yang lagi belajar code dan nggak tahu satu stack dari yang lain.
 - **Infrastructure/ops folks** (kayak penulisnya) yang lagi transisi ke full-stack development.
