@@ -152,10 +152,11 @@ MIT. Pake sesuka lo — commercially, educationally, modify, fork, whatever.
 
 ## Dibuat Oleh
 
-**Ridho Irwansyah** — SMK jurusan networking yang lagi belajar full-stack development through vibe coding dan kompetisi.
+**M. Ridho Irwansyah** — SMK jurusan Teknik Komputer dan Jaringan yang lagi belajar full-stack development through vibe coding dan kompetisi.
 
-- GitHub: [@ridhoirwansyah](https://github.com/ridhoirwansyah)
-- Portfolio/Blog: [ridhoirwansyah.my.id](https://ridhoirwansyah.my.id)
+- GitHub: [@ridhotkj](https://github.com/ridhotkj)
+- Portfolio/Blog: [www.ridhoirwansyah.my.id](https://www.ridhoirwansyah.my.id)
+- LinkedIn: [m-ridho-irwansyah](https://www.linkedin.com/in/m-ridho-irwansyah/)
 - Do Service (freelance IT): [@doservice.id](https://instagram.com/doservice.id)
 
 ---
